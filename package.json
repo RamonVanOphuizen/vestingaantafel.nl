@@ -1,0 +1,5 @@
+{
+  "name": "vestingaantafel.nl",
+  "private": true,
+  "scripts": { "build": "mkdir -p dist && cp -R site/. dist/" }
+}
